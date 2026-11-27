@@ -387,7 +387,7 @@ window.CLINIC = {
   riya: {
     enabled: true,
     name: 'Riya',
-    webhookUrl: 'https://chat.svayra.com/webhook/riya-v2',
+    webhookUrl: 'https://chat.svayra.com/webhook/concierge',
     clinicId: 'demo', // this clinic's id in the chat service
     welcome: 'Hello, I’m Riya. I can answer questions about the clinic or take an appointment request for you.',
     quick: ['Clinic timings', 'Treatments', 'Book a visit', 'Where are you?'],
